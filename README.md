@@ -98,9 +98,9 @@ Browser extension to convert images from any webpage into ASCII art directly in 
   <a href="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/Audio%20Prep%20Suite%201.jpg"><img src="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/Audio%20Prep%20Suite%201.jpg" width="160" alt="audio-prep-suite Thumbnail" style="border-radius: 6px; margin: 4px 0;" /></a>  
   Modular Python toolkit for BPM detection, key finding, silence trimming, normalization, and audio conversion.
 
-* **[youtube-movie-creator-toolkit](https://github.com/kchorst/youtube-movie-creator-toolkit)**  
-  <a href="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/youtube-movie-creator-toolkit%201.jpg"><img src="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/youtube-movie-creator-toolkit%201.jpg" width="160" alt="youtube-movie-creator-toolkit Thumbnail" style="border-radius: 6px; margin: 4px 0;" /></a>  
-  Python pipeline for automatically producing and publishing videos to YouTube.
+* **[YouTube Movie Toolkit](https://github.com/kchorst/YouTubeMovieToolkit)**  
+  <a href="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/youtube-movie-creator-toolkit%201.jpg"><img src="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/youtube-movie-creator-toolkit%201.jpg" width="160" alt="YouTube Movie Toolkit screenshot" style="border-radius: 6px; margin: 4px 0;" /></a>  
+  Windows desktop toolkit for batch rendering videos from photos and clips, reviewing metadata, and uploading selected movies to YouTube.
 
 ---
 
