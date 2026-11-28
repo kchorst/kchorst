@@ -17,6 +17,8 @@ Welcome to my open-source hub. Explore my categorized collection of browser exte
   <a href="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/Travel-Prep.jpg"><img src="https://raw.githubusercontent.com/kchorst/kchorst/main/assets/Travel-Prep.jpg" width="160" alt="Travel-Prep screenshot" /></a>  
   Offline-capable travel reference and trip planner with sourced destination profiles, preparation guidance, and country itineraries.
 
+* **[TravelAgent](https://github.com/kchorst/TravelAgent)**. Offline trip planner for Windows with a local language model, route checks against offline Wikipedia and Wikivoyage, and printable maps. Source available for noncommercial use.
+
 ---
 
 ## 🤖 Local AI, Privacy & LLM Tooling
