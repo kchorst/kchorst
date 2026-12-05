@@ -1,7 +1,14 @@
 # Kevin C. Horst
 
-**Business Systems Analyst · AI Solutions Architect · Local-First Software Builder**  
+**Business Systems Analyst · Hardware Technician · Technical Educator**
+
 Tri-Cities, WA · Open to roles and contract work
+
+I bring a hands-on background in computer hardware, software support, training and documentation, and business analysis. Across these fields, I identify problems, evaluate options, develop practical solutions, and help people use them.
+
+* **Hardware & manufacturing:** Hands-on work with wood and metal, hand tools, calibration, alignment, shop cleaning, and computer hardware troubleshooting and repair.
+* **Technical learning:** Experience developing documentation, training, and hands-on technical instruction.
+* **Analysis & solutions:** Experience translating needs into solutions, supported by current GitHub projects developed on my own time with AI coding partners.
 
 * **Interactive Portfolio & Live Demos:** [kchorst.github.io](https://kchorst.github.io)
 * **1-Click Workflow Multiplier Studio:** [Live Browser Demo](https://kchorst.github.io/workflow-multiplier.html)
