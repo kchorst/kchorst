@@ -4,6 +4,8 @@
 
 Tri-Cities, WA · Open to roles and contract work
 
+**How much could someone figure out about you from three ordinary details?** Try a one-minute deduction game about what people and AI can infer. [Play Four Guesses](https://labs.kchorst.com/) · [Online ID Check](https://labs.kchorst.com/self-check/)
+
 I bring a hands-on background in computer hardware, software support, training and documentation, and business analysis. Across these fields, I identify problems, evaluate options, develop practical solutions, and help people use them.
 
 * **Hardware & manufacturing:** Hands-on experience in analysis, calibration, and repair of electronics, wood, and metal, using hand and power tools for cleaning, calibrating, aligning, rebuilding, and testing.
