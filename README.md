@@ -20,12 +20,12 @@ I bring a hands-on background in computer hardware, software support, training a
 
 ## Labs and the visitor journey
 
-[My portfolio](https://kchorst.github.io/) introduces two short experiences about what ordinary details can reveal. I updated the entry points so visitors on a phone can tell what each tool does before tapping, try a guided example, and leave with a practical next step.
+[My portfolio](https://kchorst.github.io/) introduces two short experiences about what ordinary details can reveal. I updated the [portfolio home page](https://kchorst.github.io/) and [WordPress homepage](https://kchorst.com/) so visitors on a phone can tell what each tool does before tapping, try a guided example, and leave with a practical next step. Shared Labs links now preview the same experiences visitors see on arrival.
 
-- **[Four Guesses](https://labs.kchorst.com/)** starts with a knock at the door and shows how everyday clues lead to inferences. The results connect the game to what people and AI can infer.
-- **[Online ID Check](https://labs.kchorst.com/self-check/)** prepares suggested searches for old accounts and other places your details may appear. You choose which links to open and decide whether a result is yours.
+- **[Four Guesses](https://labs.kchorst.com/)** starts with a knock at the door and shows how everyday clues lead to inferences. The results explain what people and AI can infer, suggest one privacy step, and link to the check.
+- **[Online ID Check](https://labs.kchorst.com/self-check/)** prepares suggested searches for old accounts and other places your details may appear. You choose which links to open and decide whether a result is yours. Once you have suggestions, you can jump to a checklist and copy or print it.
 
-[Read about the visitor flow and see the source](https://github.com/kchorst/labs#how-visitors-enter-and-leave).
+[Labs visitor flow and source](https://github.com/kchorst/labs#how-visitors-enter-and-leave) · [Portfolio update and rationale](https://github.com/kchorst/kchorst.github.io#labs-on-the-portfolio). Both projects use PolyForm Noncommercial 1.0.0 for their source code.
 
 ## Core Suites & Tools
 
