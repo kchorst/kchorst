@@ -25,6 +25,8 @@ I bring a hands-on background in computer hardware, software support, training a
 - **[Four Guesses](https://labs.kchorst.com/)** starts with a knock at the door and shows how everyday clues lead to inferences. The results explain what people and AI can infer, suggest one privacy step, and link to the check.
 - **[Online ID Check](https://labs.kchorst.com/self-check/)** prepares suggested searches for old accounts and other places your details may appear. You choose which links to open and decide whether a result is yours. Once you have suggestions, you can jump to a checklist and copy or print it.
 
+The portfolio now has clickable screenshots for both demos. [Four Guesses card](https://kchorst.github.io/#four-guesses) · [Online ID Check card](https://kchorst.github.io/#online-id-check).
+
 [Labs visitor flow and source](https://github.com/kchorst/labs#how-visitors-enter-and-leave) · [Portfolio update and rationale](https://github.com/kchorst/kchorst.github.io#labs-on-the-portfolio). Both projects use PolyForm Noncommercial 1.0.0 for their source code.
 
 ## Core Suites & Tools
