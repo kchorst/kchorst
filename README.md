@@ -4,8 +4,6 @@
 
 Tri-Cities, WA · Open to roles and contract work
 
-**How much could someone figure out about you from three ordinary details?** Try a one-minute deduction game about what people and AI can infer. [Play Four Guesses](https://labs.kchorst.com/) · [Online ID Check](https://labs.kchorst.com/self-check/)
-
 I bring a hands-on background in computer hardware, software support, training and documentation, and business analysis. Across these fields, I identify problems, evaluate options, develop practical solutions, and help people use them.
 
 * **Hardware & manufacturing:** Hands-on experience in analysis, calibration, and repair of electronics, wood, and metal, using hand and power tools for cleaning, calibrating, aligning, rebuilding, and testing.
@@ -19,6 +17,15 @@ I bring a hands-on background in computer hardware, software support, training a
 * **AI Services:** [kchorst.com/services](https://kchorst.com/services/) · **Blog:** [kchorst.com/blog](https://kchorst.com/blog/) · **LinkedIn:** [linkedin.com/in/kchorst](https://linkedin.com/in/kchorst)
 
 ---
+
+## Labs and the visitor journey
+
+[My portfolio](https://kchorst.github.io/) introduces two short experiences about what ordinary details can reveal. I updated the entry points so visitors on a phone can tell what each tool does before tapping, try a guided example, and leave with a practical next step.
+
+- **[Four Guesses](https://labs.kchorst.com/)** starts with a knock at the door and shows how everyday clues lead to inferences. The results connect the game to what people and AI can infer.
+- **[Online ID Check](https://labs.kchorst.com/self-check/)** prepares suggested searches for old accounts and other places your details may appear. You choose which links to open and decide whether a result is yours.
+
+[Read about the visitor flow and see the source](https://github.com/kchorst/labs#how-visitors-enter-and-leave).
 
 ## Core Suites & Tools
 
