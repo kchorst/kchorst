@@ -6,14 +6,22 @@ Tri-Cities, WA · Open to roles and contract work
 
 I bring a hands-on background in computer hardware, software support, training and documentation, and business analysis. Across these fields, I identify problems, evaluate options, develop practical solutions, and help people use them.
 
+## Live demos and source
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| **Local vs. Cloud AI** `v1.0.0` | Compare monthly AI costs and see which requests must stay local. | [Live demo](https://kchorst.github.io/inference-accelerator.html) · [Source](https://github.com/kchorst/kchorst.github.io/blob/main/inference-accelerator.html) |
+| **AI Agent Script Builder** `v1.0.0` | Turn a procedure into a script for an employee assistant or customer chatbot. | [Live demo](https://kchorst.github.io/sop-wizard.html) · [Source](https://github.com/kchorst/kchorst.github.io/blob/main/sop-wizard.html) |
+| **AI or You** | Make workplace choices about what to hand to AI and what to check yourself. | [Play](https://kchorst.github.io/ai-or-you/) · [Source](https://github.com/kchorst/AI-or-You) |
+| **Four Guesses** | Use ordinary clues to see how people and AI can draw different conclusions. | [Play](https://labs.kchorst.com/) · [Source](https://github.com/kchorst/labs/blob/main/index.html) |
+| **Online ID Check** | Prepare searches for old accounts and places your details might appear. | [Live demo](https://labs.kchorst.com/self-check/) · [Source](https://github.com/kchorst/labs/tree/main/self-check) |
+
+
 * **Hardware & manufacturing:** Hands-on experience in analysis, calibration, and repair of electronics, wood, and metal, using hand and power tools for cleaning, calibrating, aligning, rebuilding, and testing.
 * **Technical learning:** Experience developing documentation, training, and hands-on technical instruction. Interactive workshops and boot camps a specialty.
 * **Analysis & solutions:** Experience translating needs into solutions at United Nations, Microsoft Corporation as well as at various Universities and Colleges.
 
 * **Interactive Portfolio & Live Demos:** [kchorst.github.io](https://kchorst.github.io)
-* **AI or You** [Play the workplace game](https://kchorst.github.io/ai-or-you/) · [Source and design](https://github.com/kchorst/AI-or-You)
-* **AI Agent Script Builder:** [Turn procedures into agent scripts for employees or customers](https://kchorst.github.io/sop-wizard.html)
-* **Inference Accelerator:** [Compare local and cloud AI costs and privacy](https://kchorst.github.io/inference-accelerator.html)
 * **AI Services:** [kchorst.com/services](https://kchorst.com/services/) · **Blog:** [kchorst.com/blog](https://kchorst.com/blog/) · **LinkedIn:** [linkedin.com/in/kchorst](https://linkedin.com/in/kchorst)
 
 ---
