@@ -11,7 +11,7 @@ I bring a hands-on background in computer hardware, software support, training a
 * **Analysis & solutions:** Experience translating needs into solutions at United Nations, Microsoft Corporation as well as at various Universities and Colleges.
 
 * **Interactive Portfolio & Live Demos:** [kchorst.github.io](https://kchorst.github.io)
-* **AI or You?** [Play the workplace game](https://kchorst.github.io/ai-or-you/) · [Source and design](https://github.com/kchorst/AI-or-You)
+* **AI or You** [Play the workplace game](https://kchorst.github.io/ai-or-you/) · [Source and design](https://github.com/kchorst/AI-or-You)
 * **SOP-to-Interactive Wizard:** [Live Browser Demo](https://kchorst.github.io/sop-wizard.html)
 * **Inference Accelerator:** [Live Browser Simulator](https://kchorst.github.io/inference-accelerator.html)
 * **AI Services:** [kchorst.com/services](https://kchorst.com/services/) · **Blog:** [kchorst.com/blog](https://kchorst.com/blog/) · **LinkedIn:** [linkedin.com/in/kchorst](https://linkedin.com/in/kchorst)
@@ -29,9 +29,9 @@ The portfolio now has clickable screenshots for both demos. [Four Guesses card](
 
 [Labs visitor flow and source](https://github.com/kchorst/labs#how-visitors-enter-and-leave) · [Portfolio update and rationale](https://github.com/kchorst/kchorst.github.io#labs-on-the-portfolio). Both projects use PolyForm Noncommercial 1.0.0 for their source code.
 
-## AI or You? on the portfolio
+## AI or You on the portfolio
 
-[AI or You?](https://kchorst.github.io/ai-or-you/) is a short workplace game about delegating to AI. Choose what you would do, see the immediate trade-off, and finish with a brief look at which calls you kept and which you handed over. The optional team-lead rounds cover release decisions, exceptions, and customer information.
+[AI or You](https://kchorst.github.io/ai-or-you/) is a short workplace game about delegating to AI. Choose what you would do, see the immediate trade-off, and finish with a brief look at which calls you kept and which you handed over. The optional team-lead rounds cover release decisions, exceptions, and customer information.
 
 [Game source, design notes, and scenario references](https://github.com/kchorst/AI-or-You)
 
