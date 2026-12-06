@@ -12,8 +12,8 @@ I bring a hands-on background in computer hardware, software support, training a
 
 * **Interactive Portfolio & Live Demos:** [kchorst.github.io](https://kchorst.github.io)
 * **AI or You** [Play the workplace game](https://kchorst.github.io/ai-or-you/) · [Source and design](https://github.com/kchorst/AI-or-You)
-* **SOP-to-Interactive Wizard:** [Live Browser Demo](https://kchorst.github.io/sop-wizard.html)
-* **Inference Accelerator:** [Live Browser Simulator](https://kchorst.github.io/inference-accelerator.html)
+* **AI Agent Script Builder:** [Turn procedures into agent scripts for employees or customers](https://kchorst.github.io/sop-wizard.html)
+* **Inference Accelerator:** [Compare local and cloud AI costs and privacy](https://kchorst.github.io/inference-accelerator.html)
 * **AI Services:** [kchorst.com/services](https://kchorst.com/services/) · **Blog:** [kchorst.com/blog](https://kchorst.com/blog/) · **LinkedIn:** [linkedin.com/in/kchorst](https://linkedin.com/in/kchorst)
 
 ---
