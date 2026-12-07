@@ -48,3 +48,7 @@ The portfolio now has clickable screenshots for both demos. [Four Guesses card](
 * **Browser Extensions:** `Ai-Chat-Navigator`, `Sentinel-Plus`, `Textify`, `Web-Time-Machine`
 * **Offline Travel & Field Suite:** [TravelAgent](https://github.com/kchorst/TravelAgent), [VisaBrowser](https://github.com/kchorst/VisaBrowser) ([live app](https://kchorst.github.io/VisaBrowser/)), and [Travel-Prep](https://github.com/kchorst/Travel-Prep) ([live app](https://kchorst.github.io/Travel-Prep/)). Offline use requires prior setup or cached data; confirm current travel requirements with official sources.
 * **Language, Audio & MIDI Apps:** `alphabets`, `kanji`, `kanji-web`, `mylangapp`, `mylangapp-web`, `SLPR-The-Sleep-App`, `audio-prep-suite`, `YouTubeMovieToolkit`, `MIDI-Performer`
+
+## License
+
+Project source is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Earlier versions retain their [historical license](LICENSE-LEGACY.md).
