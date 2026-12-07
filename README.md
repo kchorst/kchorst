@@ -11,7 +11,7 @@ I bring a hands-on background in computer hardware, software support, training a
 * **Analysis & solutions:** Experience translating needs into solutions at United Nations, Microsoft Corporation as well as at various Universities and Colleges.
 
 * **Interactive Portfolio & Live Demos:** [kchorst.github.io](https://kchorst.github.io)
-* **AI Services:** [kchorst.com/services](https://kchorst.com/services/) · **Blog:** [kchorst.com/blog](https://kchorst.com/blog/) · **LinkedIn:** [linkedin.com/in/kchorst](https://linkedin.com/in/kchorst)
+* **Blog:** [kchorst.com/blog](https://kchorst.com/blog/) · **LinkedIn:** [linkedin.com/in/kchorst](https://linkedin.com/in/kchorst)
 
 ## Live demos and source
 
