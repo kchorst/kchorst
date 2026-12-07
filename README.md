@@ -44,6 +44,10 @@ The portfolio now has clickable screenshots for both demos. [Four Guesses card](
 
 ## Core Suites & Tools
 
+**AI Chat Navigator v15 preview:** The Chrome side panel adds ChatGPT and experimental Copilot history support, multi-chat selection, digest exports, and automatic filtering for the active AI tab. Bulk deletion is experimental; deletion and distillation need further signed-in testing. Copilot transcript extraction is not available. [Project repository](https://github.com/kchorst/AI-Chat-Navigator)
+
+[<img src="https://kchorst.github.io/media/ai-chat-navigator-v15.png" width="210" alt="AI Chat Navigator v15 with sample conversations">](https://github.com/kchorst/AI-Chat-Navigator)
+
 * **Local LLM & Inference Utilities:** `LLM-Parametizer`, `LLM-Tester`, `LLM-Radar`, `tps-meter`
 * **Browser Extensions:** `Ai-Chat-Navigator`, `Sentinel-Plus`, `Textify`, `Web-Time-Machine`
 * **Offline Travel & Field Suite:** [TravelAgent](https://github.com/kchorst/TravelAgent), [VisaBrowser](https://github.com/kchorst/VisaBrowser) ([live app](https://kchorst.github.io/VisaBrowser/)), and [Travel-Prep](https://github.com/kchorst/Travel-Prep) ([live app](https://kchorst.github.io/Travel-Prep/)). Offline use requires prior setup or cached data; confirm current travel requirements with official sources.
