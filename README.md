@@ -19,7 +19,7 @@ I bring a hands-on background in computer hardware, software support, training a
 | --- | --- | --- |
 | **Local vs. Cloud AI** `v1.0.0`<br><a href="https://kchorst.github.io/inference-accelerator.html"><img src="https://kchorst.github.io/media/inference-preview.jpg" width="128" alt="Local vs. Cloud AI preview"></a> | Compare monthly AI costs and see which requests must stay local. | [Live demo](https://kchorst.github.io/inference-accelerator.html) · [Source](https://github.com/kchorst/Local-vs-Cloud-AI) |
 | **AI Agent Script Builder** `v1.0.0`<br><a href="https://kchorst.github.io/sop-wizard.html"><img src="https://kchorst.github.io/media/sop-preview.jpg" width="128" alt="AI Agent Script Builder preview"></a> | Turn a procedure into a script for an employee assistant or customer chatbot. | [Live demo](https://kchorst.github.io/sop-wizard.html) · [Source](https://github.com/kchorst/AI-Agent-Script-Builder) |
-| **AI or You**<br><a href="https://kchorst.github.io/ai-or-you/"><img src="https://kchorst.github.io/media/ai-or-you-preview.jpg" width="128" alt="AI or You preview"></a> | Make workplace choices about what to hand to AI and what to check yourself. | [Play](https://kchorst.github.io/ai-or-you/) · [Source](https://github.com/kchorst/AI-or-You) |
+| **AI or You** `v1.0`<br><a href="https://kchorst.github.io/ai-or-you/"><img src="https://kchorst.github.io/media/ai-or-you-preview.jpg" width="128" alt="AI or You preview"></a> | Make workplace choices about what to hand to AI and what to check yourself. | [Play](https://kchorst.github.io/ai-or-you/) · [Source](https://github.com/kchorst/AI-or-You) |
 | **Four Guesses**<br><a href="https://labs.kchorst.com/"><img src="https://kchorst.github.io/media/four-guesses.jpg" width="128" alt="Four Guesses preview"></a> | Use ordinary clues to see how people and AI can draw different conclusions. | [Play](https://labs.kchorst.com/) · [Source](https://github.com/kchorst/Four-Guesses) |
 | **Online ID Check**<br><a href="https://labs.kchorst.com/self-check/"><img src="https://kchorst.github.io/media/online-id-check.jpg" width="128" alt="Online ID Check preview"></a> | Prepare searches for old accounts and places your details might appear. | [Live demo](https://labs.kchorst.com/self-check/) · [Source](https://github.com/kchorst/Online-ID-Check) |
 
@@ -38,7 +38,7 @@ The portfolio now has clickable screenshots for both demos. [Four Guesses card](
 
 ## AI or You on the portfolio
 
-[AI or You](https://kchorst.github.io/ai-or-you/) is a short workplace game about delegating to AI. Choose what you would do, see the immediate trade-off, and finish with a brief look at which calls you kept and which you handed over. The optional team-lead rounds cover release decisions, exceptions, and customer information.
+[AI or You](https://kchorst.github.io/ai-or-you/) is a short workplace game about delegating to AI. Choose what you would do, see the immediate trade-off, and finish with a brief look at which calls you kept and which you handed over. The optional team scenarios cover release decisions, exceptions, and customer information.
 
 [Game source, design notes, and scenario references](https://github.com/kchorst/AI-or-You)
 
